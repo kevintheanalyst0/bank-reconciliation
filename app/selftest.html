@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; frame-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>RUNNING</title>
+  <style>body{font:14px system-ui;margin:12px} iframe{width:1280px;height:1000px;border:1px solid #ccc} pre{white-space:pre-wrap}</style>
+</head>
+<body>
+  <pre id="result">pending</pre>
+  <iframe id="app" src="../index.html" title="cuadre"></iframe>
+  <script src="./selftest-guard.js"></script>
+  <script src="../kit/vendor/sheetjs/xlsx.full.min.js"></script>
+  <script type="module" src="./selftest.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* Design tokens: "glass". A neutral, lit background (white to soft periwinkle), frosted translucent panels, very round corners, light type.
+   The same look for every page of the kit. Override any token on :root to white-label it for a client. */
+@font-face { font-family: "Hanken Grotesk"; src: url("../fonts/hanken-latin-ext.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Hanken Grotesk"; src: url("../fonts/hanken-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --kit-font: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
+  --kit-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --kit-bg: #e9edf6;
+  --kit-surface: rgba(255, 255, 255, 0.62);      /* panels and inputs: frosted glass over the lit background */
+  --kit-surface-2: rgba(255, 255, 255, 0.38);
+  --kit-glass-strong: rgba(255, 255, 255, 0.82);
+  --kit-text: #1b2236;
+  --kit-text-2: #4d5772;
+  --kit-text-3: #7b86a3;
+  --kit-border: rgba(58, 74, 128, 0.11);
+  --kit-border-strong: rgba(58, 74, 128, 0.22);
+  --kit-edge: rgba(255, 255, 255, 0.78);        /* the bright rim of every glass panel */
+
+  --kit-accent: #4a5ba6;                         /* slate periwinkle: the only accent, the same on every page; never violet */
+  --kit-on-accent: #ffffff;
+  --kit-primary: #1f2842;                        /* main buttons: deep slate */
+  --kit-accent-hover: color-mix(in srgb, var(--kit-accent) 86%, #000);
+  --kit-accent-strong: color-mix(in srgb, var(--kit-accent) 80%, #000);
+  --kit-accent-soft: color-mix(in srgb, var(--kit-accent) 12%, transparent);
+  --kit-accent-glow: color-mix(in srgb, var(--kit-accent) 18%, transparent);
+  --kit-good: #1f9d6a;
+  --kit-warn: #d4860f;
+  --kit-bad: #d4443a;
+  --kit-good-soft: rgba(31, 157, 106, 0.13);
+  --kit-bad-soft: rgba(212, 68, 58, 0.11);
+
+  --kit-radius: 30px;
+  --kit-radius-sm: 18px;
+  --kit-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 24px 48px -24px rgba(52, 66, 120, 0.32);
+  --kit-shadow-lift: 0 1px 0 rgba(255, 255, 255, 0.95) inset, 0 30px 60px -22px rgba(52, 66, 120, 0.42);
+  --kit-gutter: 16px;
+  --kit-max: 1280px;
+}
